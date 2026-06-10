@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MENTOR-MENTEE CONNECT</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="bx bx-brain"></i>
+                <span>MENTOR-MENTEE CONNECT</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#dashboard">📊 Dashboard</a></li>
+                <li><a href="#messages">💬 Messages</a></li>
+                <li><a href="#resources">📚 Resources</a></li>
+                <li><a href="#profile">👤 Profile</a></li>
+            </ul>
+            <button class="cta-button">🚪 Logout</button>
+            <button class="menu-toggle" id="menu-toggle">
+                <i class="bx bx-menu"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="dashboard" class="dashboard-container">
+            <div class="user-info">
+                <img src="images/mentor-avatar.svg" alt="User Avatar" class="avatar">
+                <h2>👋 Welcome, [User Name]!</h2>
+                <p>Role: <span class="user-role">[Mentor/Mentee]</span></p>
+            </div>
+            <div class="quick-actions">
+                <h3>⚡ Quick Actions</h3>
+                <button class="action-button">
+                    <i class="bx bx-message-dots"></i>
+                    <span>New Message</span>
+                </button>
+                <button class="action-button">
+                    <i class="bx bx-book-open"></i>
+                    <span>View Resources</span>
+                </button>
+                <button class="action-button">
+                    <i class="bx bx-calendar-check"></i>
+                    <span>Schedule Meeting</span>
+                </button>
+            </div>
+            <div class="upcoming-events">
+                <h3>📅 Upcoming</h3>
+                <ul>
+                    <li><i class="bx bx-calendar"></i>Meeting with [Mentee Name] - Tomorrow</li>
+                    <li><i class="bx bx-task"></i>Review Project Proposal - Friday</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="messages" class="messages-section">
+            <div class="messages-container">
+                <div class="chat-list">
+                    <h3>💬 Chat</h3>
+                    <div class="chat-item active">
+                        <img src="images/avatar-mentee1.svg" alt="Mentee Avatar">
+                        <div class="chat-info">
+                            <h4>[Mentee Name]</h4>
+                            <p>Last message....</p>
+                        </div>
+                        <span class="timestamp">10:30 AM</span>
+                    </div>
+                    <div class="chat-item">
+                        <img src="images/avatar-mentee2.svg" alt="Mentee Avatar">
+                        <div class="chat-info">
+                            <h4>[Mentee Name]</h4>
+                            <p>How is your progress?</p>
+                        </div>
+                        <span class="timestamp">Yesterday</span>
+                </div>
+                <div class="chat-item">
+                    <img src="images/avatar-mentee3.svg" alt="Mentee Avatar">
+                    <div class="chat-info">
+                        <h4>[Mentee Name]</h4>
+                        <p>Can we schedule a meeting?</p>
+                    </div>
+                    <span class="timestamp">2 days ago</span> 
+                </div>
+            </div>
+            <div class="chat-window">
+                <div class="chat-header">
+                    <img src="images/avatar-current-chat.svg" alt="Current Chat Avatar">
+                    <h3>[Chatting With User Name]</h3>
+                    <div class="chat-options">
+                        <i class="bx bx-video-plus"></i>
+                        <i class="bx bx-phone"></i>
+                    </div>
+                </div>
+                <div class="message-area">
+                    <div class="message-received">
+                        <p>Hello! How can I help you today?</p>
+                        <span class="time">10:30 AM</span>
+                    </div>
+                    <div class="message sent">
+                        <p>Hi! I'm strggling with the javaScript assignment.</p>
+                        <span class="time">10:31 AM</span>
+                    </div>
+                    <div class="message-received">
+                        <p>No problem, let's work through it. What have you tried so far?</p>
+                        <span class="time">10:32 AM</span>
+                    </div>
+                </div>
+                <div class="message-input">
+                    <input type="text" placeholder="Type your message...">
+                    <button class="send-button">
+                        <i class="bx bx-send"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="resources" class="resources-section">
+            <div class="resources-container">
+                <h2>📚 Learning Resources</h2>
+                <div class="resource-card">
+                    <img src="images/resource-html.jpg" alt="Resource Image">
+                    <h3>🏷️ Introduction to HTML</h3>
+                    <p>A beginner-friendly guide to HTML fundamentals and best practices.</p>
+                    <a href="#" class="link-button">Learn More</a>
+                </div>
+                <div class="resource-card">
+                    <img src="images/resource-css.jpg" alt="Resource Image">
+                    <h3>📐 CSS Flexbox Explained</h3>
+                    <p>Master responsive layouts with Flexbox and modern CSS techniques.</p>
+                    <a href="#" class="link-button">Learn More</a>
+                </div>
+                <div class="resource-card">
+                    <img src="images/resource-javascript.jpg" alt="Resource Image">
+                    <h3>⚙️ JavaScript Basics</h3>
+                    <p>Essential concepts for building interactive and dynamic web pages.</p>
+                    <a href="#" class="link-button">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="profile" class="profile-section">
+            <div class="profile-container">
+                <h2>👤 User Profile</h2>
+                <div class="profile-details">
+                    <img src="images/avatar-profile.svg" alt="User Avatar" class="avatar">
+                    <h3>[Full Name]</h3>
+                    <p><strong>📧 Email:</strong> [user@example.com]</p>
+                    <p><strong>👥 Role:</strong> [Mentor/Mentee]</p> 
+                    <p><strong>📝 Bio:</strong> [A brief description about the user.]</p>
+                    <button class="edit-button">✏️ Edit Profile</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p id="copyright">&copy; 2024 MENTOR-MENTEE CONNECT. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#" title="Facebook"><i class="bx bxl-facebook"></i></a>
+            <a href="#" title="Twitter"><i class="bx bxl-twitter"></i></a>
+            <a href="#" title="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+            <a href="#" title="Instagram"><i class="bx bxl-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script src="scritp.js"></script>
+</body>
+</html>
